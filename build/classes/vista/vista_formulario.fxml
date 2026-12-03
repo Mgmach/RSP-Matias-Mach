@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="TOP_CENTER" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.ControladorFormulario">
+   <padding><Insets bottom="16.0" left="24.0" right="24.0" top="16.0" /></padding>
+   <Label fx:id="titulo" text="Atracción">
+      <font><Font size="26.0" /></font>
+   </Label>
+   <GridPane hgap="12.0" vgap="8.0">
+      <columnConstraints>
+         <ColumnConstraints minWidth="190.0" />
+         <ColumnConstraints minWidth="230.0" />
+      </columnConstraints>
+      <Label text="ID:" GridPane.rowIndex="0" />
+      <TextField fx:id="id" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+      <Label text="Nombre:" GridPane.rowIndex="1" />
+      <TextField fx:id="nombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+      <Label text="Capacidad máxima (personas):" GridPane.rowIndex="2" />
+      <TextField fx:id="capacidad" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+      <Label text="Mantenimiento mensual ($):" GridPane.rowIndex="3" />
+      <TextField fx:id="costo" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+      <Label text="Año de instalación:" GridPane.rowIndex="4" />
+      <TextField fx:id="anio" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+      <Label text="Fabricante:" GridPane.rowIndex="5" />
+      <ComboBox fx:id="fabricante" maxWidth="Infinity" promptText="Seleccionar fabricante..." GridPane.columnIndex="1" GridPane.rowIndex="5" />
+   </GridPane>
+   <Label text="Tipo de Atracción" />
+   <HBox alignment="CENTER" spacing="30.0">
+      <RadioButton fx:id="mecanica" minWidth="110.0" mnemonicParsing="false" onAction="#cambiarTipo" selected="true" text="Mecánica">
+         <toggleGroup><ToggleGroup fx:id="tipo" /></toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="acuatica" minWidth="110.0" mnemonicParsing="false" onAction="#cambiarTipo" text="Acuática" toggleGroup="$tipo" />
+   </HBox>
+   <HBox alignment="CENTER" spacing="12.0">
+      <Label fx:id="etiquetaDato" minWidth="190.0" text="Velocidad máxima (km/h):" />
+      <TextField fx:id="dato" prefWidth="230.0" />
+   </HBox>
+   <HBox alignment="CENTER" spacing="10.0">
+      <Button defaultButton="true" minWidth="100.0" mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+      <Button cancelButton="true" minWidth="100.0" mnemonicParsing="false" onAction="#cancelar" text="Cancelar" />
+   </HBox>
+</VBox>

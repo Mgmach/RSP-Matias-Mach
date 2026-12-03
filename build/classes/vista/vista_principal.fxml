@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="TOP_CENTER" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.ControladorPrincipal">
+   <padding><Insets bottom="16.0" left="16.0" right="16.0" top="16.0" /></padding>
+   <Label text="Parque de Diversiones">
+      <font><Font size="30.0" /></font>
+   </Label>
+   <Label text="Lista de Atracciones" />
+   <ListView fx:id="lista" prefHeight="300.0" prefWidth="1000.0" />
+   <HBox alignment="CENTER" spacing="10.0">
+      <Button minWidth="100.0" mnemonicParsing="false" onAction="#agregar" text="Agregar" />
+      <Button minWidth="100.0" mnemonicParsing="false" onAction="#modificar" text="Modificar" />
+      <Button minWidth="100.0" mnemonicParsing="false" onAction="#eliminar" text="Eliminar" />
+      <Button minWidth="120.0" mnemonicParsing="false" onAction="#verDetalles" text="Ver detalles" />
+   </HBox>
+   <HBox alignment="CENTER" spacing="10.0">
+      <Button minWidth="200.0" mnemonicParsing="false" onAction="#exportar" text="Exportar alta capacidad" />
+      <Button minWidth="230.0" mnemonicParsing="false" onAction="#verAltaCapacidad" text="Ver atracciones de alta capacidad" />
+      <Button minWidth="250.0" mnemonicParsing="false" onAction="#verCosto" text="Ver costo total de mantenimiento" />
+   </HBox>
+</VBox>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="TOP_CENTER" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.ControladorAltaCapacidad">
+   <padding><Insets bottom="16.0" left="16.0" right="16.0" top="16.0" /></padding>
+   <Label text="Atracciones de alta capacidad">
+      <font><Font size="24.0" /></font>
+   </Label>
+   <Label text="(más de 50 personas)" />
+   <TextArea fx:id="contenido" editable="false" prefHeight="260.0" prefWidth="760.0" wrapText="true" />
+   <Button cancelButton="true" minWidth="100.0" mnemonicParsing="false" onAction="#cerrar" text="Cerrar" />
+</VBox>
